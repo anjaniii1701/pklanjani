@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Paket hemat berdua">
+  <rect width="640" height="480" rx="32" fill="#fff4d6"/>
+  <ellipse cx="320" cy="370" rx="246" ry="56" fill="#ffe0a4"/>
+  <g transform="translate(48 12)">
+    <rect x="410" y="146" width="72" height="190" rx="18" fill="#e5382d"/>
+    <rect x="421" y="120" width="50" height="35" rx="10" fill="#ffcb35"/>
+    <path d="M430 120 418 72" stroke="#201713" stroke-width="10" stroke-linecap="round"/>
+    <rect x="420" y="180" width="52" height="92" rx="14" fill="#fff7df" opacity=".85"/>
+  </g>
+  <g>
+    <path fill="#bb571e" d="M135 272c-13-61 43-114 102-86 30-52 107-51 135 2 59-20 117 37 99 97 38 39 5 106-50 102-36 46-105 39-132-13-48 27-111-4-116-60-20-3-34-20-38-42Z"/>
+    <path fill="#e88b23" d="M166 274c-9-43 30-79 72-59 21-36 76-35 96 1 42-14 83 27 70 69 27 27 4 75-35 72-25 32-73 27-92-9-34 19-79-3-82-42-15-2-25-14-29-32Z"/>
+    <path fill="#ffc938" d="M174 217c74-41 197-37 271 14 41 28 37 75-1 83-28 5-40-23-67-9-30 15-19 54-54 60-40 7-37-50-67-49-30 2-35 37-68 27-41-13-56-75-14-126Z"/>
+  </g>
+  <g fill="#e5a11b">
+    <rect x="362" y="266" width="32" height="94" rx="15" transform="rotate(18 362 266)"/>
+    <rect x="409" y="256" width="32" height="108" rx="15" transform="rotate(10 409 256)"/>
+    <rect x="455" y="270" width="32" height="86" rx="15" transform="rotate(26 455 270)"/>
+  </g>
+</svg>

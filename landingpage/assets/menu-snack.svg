@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Cheese fries">
+  <rect width="640" height="480" rx="32" fill="#fff1cf"/>
+  <ellipse cx="320" cy="364" rx="226" ry="58" fill="#ffdca1"/>
+  <g fill="#e5a11b">
+    <rect x="178" y="122" width="38" height="225" rx="18" transform="rotate(-13 178 122)"/>
+    <rect x="235" y="100" width="38" height="248" rx="18" transform="rotate(-5 235 100)"/>
+    <rect x="298" y="112" width="38" height="240" rx="18" transform="rotate(8 298 112)"/>
+    <rect x="366" y="103" width="38" height="248" rx="18" transform="rotate(16 366 103)"/>
+    <rect x="430" y="132" width="38" height="214" rx="18" transform="rotate(25 430 132)"/>
+  </g>
+  <path fill="#ffc938" d="M169 229c82-48 225-42 314 19 42 29 35 78-9 84-31 4-50-25-81-7-34 20-23 62-66 66-45 4-44-58-82-53-39 5-51 44-85 21-43-30-35-93 9-130Z"/>
+  <path fill="#fff0a0" d="M222 230c75-20 152-18 231 6 17 5 13 29-5 26-78-15-148-16-218-1-19 4-27-26-8-31Z" opacity=".7"/>
+</svg>

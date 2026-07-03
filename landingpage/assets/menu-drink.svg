@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Es teh lemon">
+  <rect width="640" height="480" rx="32" fill="#e9fff2"/>
+  <ellipse cx="320" cy="372" rx="190" ry="48" fill="#cdebd7"/>
+  <path fill="#f3bc35" d="M222 116h196l-28 250H250L222 116Z"/>
+  <path fill="#fff8dc" d="M234 116h172l-7 62H241l-7-62Z" opacity=".72"/>
+  <path fill="#d98b18" d="M247 212h146l-15 128H263l-16-128Z" opacity=".58"/>
+  <ellipse cx="320" cy="116" rx="102" ry="24" fill="#fff8dc"/>
+  <ellipse cx="320" cy="116" rx="76" ry="14" fill="#f3bc35"/>
+  <path d="M374 91 416 38" stroke="#201713" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="248" cy="172" r="24" fill="#fff8dc" opacity=".82"/>
+  <circle cx="332" cy="154" r="20" fill="#fff8dc" opacity=".72"/>
+  <circle cx="384" cy="205" r="18" fill="#fff8dc" opacity=".66"/>
+  <circle cx="424" cy="174" r="38" fill="#ffe071"/>
+  <circle cx="424" cy="174" r="26" fill="#fff3a6"/>
+  <path d="M424 139v70M389 174h70M399 149l50 50M449 149l-50 50" stroke="#f2b42d" stroke-width="5"/>
+</svg>

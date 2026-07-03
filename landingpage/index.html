@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chicken RichCheese | Ayam Crispy Saus Keju Melimpah</title>
+    <meta name="description" content="Chicken RichCheese menyajikan ayam crispy saus keju signature, paket hemat, promo harian, lokasi toko, dan checkout cepat lewat WhatsApp.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Chicken RichCheese">
+        <span class="brand-mark">RC</span>
+        <span>
+          <strong>Chicken RichCheese</strong>
+          <small>Crispy. Cheesy. Fresh.</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#menu">Menu</a>
+        <a href="#promo">Promo</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <a class="header-order" href="#menu">Pesan</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Fresh cooked setiap pesanan</p>
+          <h1>Ayam crispy dengan saus keju melimpah.</h1>
+          <p class="hero-text">Pilih paket favoritmu, tambah extra cheese, lalu checkout cepat lewat WhatsApp. Cocok untuk makan siang, nongkrong, atau traktiran rame-rame.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">Pesan Sekarang</a>
+            <a class="btn btn-secondary" href="#promo">Lihat Promo</a>
+          </div>
+          <div class="hero-stats" aria-label="Keunggulan toko">
+            <span><strong>15 menit</strong> estimasi siap</span>
+            <span><strong>4.8/5</strong> rating pelanggan</span>
+            <span><strong>3 level</strong> pedas</span>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Ilustrasi ayam crispy saus keju">
+          <img src="assets/richcheese-hero.svg" alt="Ayam crispy Chicken RichCheese dengan saus keju">
+          <div class="hero-badge"><strong>Best Seller</strong>Paket RichCheese Original</div>
+        </div>
+      </section>
+
+      <section class="quick-info" aria-label="Layanan Chicken RichCheese">
+        <article><span>01</span><h2>Saus Keju Signature</h2><p>Racikan creamy gurih yang dituangkan hangat di atas ayam crispy.</p></article>
+        <article><span>02</span><h2>Takeaway & Delivery</h2><p>Pesan untuk ambil sendiri atau kirim ke alamat lewat WhatsApp.</p></article>
+        <article><span>03</span><h2>Paket Hemat</h2><p>Pilihan nasi, ayam, minuman, dan snack untuk semua mood.</p></article>
+      </section>
+
+      <section class="section menu-section" id="menu">
+        <div class="section-heading">
+          <p class="eyebrow">Menu favorit</p>
+          <h2>Pilih ayammu, kami banjiri kejunya.</h2>
+          <p>Filter menu, lihat detail, tambah topping, lalu kirim pesanan otomatis ke WhatsApp.</p>
+        </div>
+
+        <div class="menu-layout">
+          <div class="menu-panel">
+            <div class="filters" aria-label="Filter kategori menu">
+              <button class="filter-btn active" type="button" data-filter="all">Semua</button>
+              <button class="filter-btn" type="button" data-filter="paket">Paket Ayam</button>
+              <button class="filter-btn" type="button" data-filter="original">Original</button>
+              <button class="filter-btn" type="button" data-filter="spicy">Spicy Cheese</button>
+              <button class="filter-btn" type="button" data-filter="snack">Snack</button>
+              <button class="filter-btn" type="button" data-filter="minuman">Minuman</button>
+              <button class="filter-btn" type="button" data-filter="hemat">Paket Hemat</button>
+            </div>
+            <div class="menu-grid" id="menuGrid"></div>
+          </div>
+
+          <aside class="cart" aria-label="Keranjang pesanan">
+            <div class="cart-header">
+              <div><p class="eyebrow">Keranjang</p><h2>Pesananmu</h2></div>
+              <button class="icon-btn" type="button" id="clearCart" aria-label="Kosongkan keranjang">x</button>
+            </div>
+            <div class="cart-items" id="cartItems"><p class="empty-cart">Belum ada pesanan. Pilih menu favoritmu dulu.</p></div>
+            <label class="field"><span>Nama</span><input id="customerName" type="text" placeholder="Nama pelanggan"></label>
+            <label class="field"><span>Alamat</span><input id="customerAddress" type="text" placeholder="Alamat delivery atau ambil di toko"></label>
+            <label class="field"><span>Catatan</span><textarea id="customerNote" rows="3" placeholder="Level pedas, jam ambil, atau request lain"></textarea></label>
+            <div class="cart-total"><span>Total</span><strong id="cartTotal">Rp0</strong></div>
+            <a class="btn btn-primary checkout disabled" id="checkoutBtn" href="#" aria-disabled="true">Checkout WhatsApp</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section promo-section" id="promo">
+        <div class="section-heading"><p class="eyebrow">Promo aktif</p><h2>Lebih hemat, kejunya tetap royal.</h2></div>
+        <div class="promo-grid">
+          <article class="promo-card promo-main"><span>1-31 Juli 2026</span><h3>Paket Hemat Berdua</h3><p>2 Paket RichCheese Original + 2 Es Teh mulai Rp49.000 setiap Senin-Jumat pukul 11.00-14.00.</p><small>Syarat: dine-in/takeaway, selama persediaan masih ada.</small></article>
+          <article class="promo-card"><span>Setiap hari</span><h3>Gratis Extra Cheese</h3><p>Gratis topping keju untuk pembelian minimal 3 paket ayam.</p><small>Sebutkan promo saat checkout WhatsApp.</small></article>
+          <article class="promo-card"><span>Weekend</span><h3>Bundling Ayam + Minuman</h3><p>Tambah minuman lemon tea hanya Rp5.000 untuk setiap paket ayam.</p><small>Berlaku Sabtu-Minggu pukul 12.00-18.00.</small></article>
+        </div>
+      </section>
+
+      <section class="section experience-section">
+        <div class="section-heading"><p class="eyebrow">Kenapa pilih kami</p><h2>Rasa cepat saji, detailnya tetap serius.</h2></div>
+        <div class="experience-grid">
+          <article><img src="assets/menu-richcheese.svg" alt="Paket ayam keju"><h3>Dimasak saat dipesan</h3><p>Ayam tetap renyah, nasi hangat, dan saus keju tidak menggumpal.</p></article>
+          <article><img src="assets/menu-spicy.svg" alt="Ayam spicy cheese"><h3>Level pedas fleksibel</h3><p>Pilih original, spicy, atau fire cheese sesuai selera.</p></article>
+          <article><img src="assets/menu-snack.svg" alt="Snack kentang keju"><h3>Cocok untuk sharing</h3><p>Menu snack dan paket hemat siap menemani nongkrong.</p></article>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="section-heading"><p class="eyebrow">Kata pelanggan</p><h2>Yang bikin balik lagi.</h2></div>
+        <div class="testimonial-grid">
+          <blockquote><p>"Ayamnya masih crispy pas sampai rumah. Saus kejunya banyak banget."</p><cite>Rani, Mahasiswa</cite></blockquote>
+          <blockquote><p>"Paket berduanya pas buat makan siang kantor. Checkout WhatsApp gampang."</p><cite>Dimas, Karyawan</cite></blockquote>
+          <blockquote><p>"Fire cheese-nya nampol, tapi tetap creamy. Anak-anak suka originalnya."</p><cite>Putri, Pelanggan keluarga</cite></blockquote>
+        </div>
+      </section>
+
+      <section class="section location-section" id="lokasi">
+        <div class="location-copy">
+          <p class="eyebrow">Lokasi toko</p>
+          <h2>Mampir atau pesan dari rumah.</h2>
+          <p>Jl. Raya RichCheese No. 17, Jakarta Timur. Buka setiap hari pukul 10.00-22.00 WIB untuk dine-in, takeaway, dan delivery.</p>
+          <ul class="service-list"><li>Dine-in</li><li>Takeaway</li><li>Delivery WhatsApp</li><li>Pesanan kantor</li></ul>
+          <div class="location-actions">
+            <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Jl.%20Raya%20RichCheese%20No.%2017%20Jakarta%20Timur" target="_blank" rel="noreferrer">Buka di Maps</a>
+            <a class="btn btn-secondary" href="#kontak">Hubungi Toko</a>
+          </div>
+        </div>
+        <div class="map-embed" aria-label="Peta lokasi toko">
+          <iframe title="Peta Chicken RichCheese Jakarta Timur" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Jakarta%20Timur&output=embed"></iframe>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="kontak">
+        <div class="section-heading"><p class="eyebrow">Kontak</p><h2>Order cepat atau tanya pesanan besar.</h2></div>
+        <div class="contact-layout">
+          <div class="contact-links">
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noreferrer"><strong>WhatsApp</strong><span>0812-3456-7890</span></a>
+            <a href="https://instagram.com/" target="_blank" rel="noreferrer"><strong>Instagram</strong><span>@richcheese.chicken</span></a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noreferrer"><strong>TikTok</strong><span>@richcheese.chicken</span></a>
+            <a href="https://gofood.co.id/" target="_blank" rel="noreferrer"><strong>Delivery</strong><span>GoFood, GrabFood, ShopeeFood</span></a>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <label class="field"><span>Nama</span><input name="name" type="text" placeholder="Nama kamu" required></label>
+            <label class="field"><span>Pesan</span><textarea name="message" rows="4" placeholder="Tanya kerja sama, pesanan kantor, atau request menu" required></textarea></label>
+            <button class="btn btn-primary" type="submit">Kirim via WhatsApp</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div class="product-modal" id="productModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="icon-btn modal-close" type="button" data-close-modal aria-label="Tutup detail">x</button>
+        <img id="modalImage" src="" alt="">
+        <div class="modal-content">
+          <span class="tag" id="modalLabel"></span>
+          <h2 id="modalTitle"></h2>
+          <p id="modalDescription"></p>
+          <div class="option-group" id="spiceOptions"></div>
+          <div class="option-group" id="addonOptions"></div>
+          <div class="modal-total"><span>Estimasi total</span><strong id="modalTotal">Rp0</strong></div>
+          <button class="btn btn-primary" type="button" id="modalAddBtn">Tambah ke Keranjang</button>
+        </div>
+      </article>
+    </div>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand footer-brand" href="#home" aria-label="Chicken RichCheese"><span class="brand-mark">RC</span><span><strong>Chicken RichCheese</strong><small>Order cepat, makan puas.</small></span></a>
+        <p>Ayam crispy saus keju signature untuk dine-in, takeaway, delivery, dan pesanan rame-rame.</p>
+      </div>
+      <div><h2>Kontak</h2><a href="https://wa.me/6281234567890" target="_blank" rel="noreferrer">WhatsApp: 0812-3456-7890</a><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram: @richcheese.chicken</a><a href="https://www.tiktok.com/" target="_blank" rel="noreferrer">TikTok: @richcheese.chicken</a></div>
+      <div><h2>Jam Buka</h2><p>Senin-Minggu<br>10.00-22.00 WIB</p></div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
